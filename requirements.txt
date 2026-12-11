@@ -8,9 +8,9 @@
 # Also absent on purpose: `anthropic`. There is no API key in this deployment and
 # no code path that would use one. See the main repo for the generation step.
 
-streamlit>=1.38
-chromadb>=0.5          # persistent vector store + the ONNX MiniLM embedder
-onnxruntime>=1.17      # runs that model (pulled in explicitly, not via extras)
-tokenizers>=0.15       # its tokenizer
-tqdm>=4.66             # progress bar on the one-time model download
-numpy>=1.26
+streamlit>=1.68.0
+chromadb>=1.5.9          # persistent vector store + the ONNX MiniLM embedder
+onnxruntime>=1.32.0      # runs that model (pulled in explicitly, not via extras)
+tokenizers>=0.23.3       # its tokenizer
+tqdm>=4.70.1             # progress bar on the one-time model download
+numpy>=2.5.5
